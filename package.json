@@ -35,8 +35,27 @@
     "whitebox-pentest/commands/**"
   ],
   "license": "MIT",
+  "keywords": [
+    "appsec",
+    "ai-security",
+    "claude-code",
+    "claude-code-plugin",
+    "whitebox-security",
+    "sast",
+    "vulnerability-scanner",
+    "security-review",
+    "threat-modeling",
+    "semgrep",
+    "joern",
+    "codeql",
+    "sarif"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/allsmog/vuln-scout.git"
+    "url": "git+https://github.com/allsmog/vuln-scout.git"
+  },
+  "homepage": "https://github.com/allsmog/vuln-scout#readme",
+  "bugs": {
+    "url": "https://github.com/allsmog/vuln-scout/issues"
   }
 }
