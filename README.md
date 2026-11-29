@@ -4,9 +4,10 @@
 
 <h1 align="center">VulnScout</h1>
 
-<p align="center"><strong>Claude Code plugin for whitebox security review with deterministic quick scans, evidence-backed verification, and portable reports.</strong></p>
+<p align="center"><strong>Claude Code plugin for local white-box security review with Semgrep, optional CodeQL and Joern analysis, SARIF reports, and a CI gate.</strong></p>
 
 <p align="center">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
   <a href="docs/feature-maturity.md"><img alt="stable quick scan" src="https://img.shields.io/badge/quick%20scan-stable-16a34a"></a>
   <a href="docs/feature-maturity.md"><img alt="deep analyzers beta" src="https://img.shields.io/badge/deep%20analyzers-beta-ca8a04"></a>
   <a href="docs/feature-maturity.md"><img alt="auto fix experimental" src="https://img.shields.io/badge/auto--fix-experimental-6b7280"></a>
@@ -19,6 +20,8 @@ For MCP hosts, VulnScout also ships a local stdio MCP server with scanner, repor
 VulnScout runs scanner binaries and Joern CPGQL locally against the workspace you
 provide. The stable `quick` path uses bundled rules and does not require a remote
 service.
+
+[Try the bundled demo](#5-minute-demo) · [Install VulnScout](#install)
 
 ## Prerequisites
 
