@@ -65,6 +65,10 @@ Expected quick-profile result: four findings from bundled local rules.
 | medium | Browser XSS |
 | medium | Express open redirect |
 
+![VulnScout HTML report showing four local Semgrep findings from the bundled demo fixture](docs/report-preview.png)
+
+The bundled fixture report shows four scanner findings. Its summary separates detected signals from verified findings.
+
 ## Stable Promise
 
 See [feature maturity](docs/feature-maturity.md) for the full stability matrix.
